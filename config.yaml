@@ -1,0 +1,17 @@
+workstation:
+  # The IP or hostname of the target machine
+  host: "192.168.1.100" 
+  # SSH Port
+  port: 22              
+  # Username to SSH as
+  user: "admin"          
+  # Path to private key inside container (e.g., /app/keys/id_rsa)
+  ssh_key_path: "/app/keys/id_rsa" 
+  # The MAC address for WOL (XX:XX:XX:XX:XX:XX)
+  mac_address: "aa:bb:cc:dd:ee:ff"
+
+app:
+  # Time in minutes of inactivity before auto-shutdown
+  idle_timeout_minutes: 30
+  # Interval in seconds to check workstation status
+  check_interval_seconds: 60
